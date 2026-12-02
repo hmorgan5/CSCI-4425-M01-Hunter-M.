@@ -49,6 +49,7 @@ pip install --no-cache-dir numpy==2.4.1 matplotlib==3.10.8
 
 The scripts automatically use CUDA when available and otherwise use the CPU. The completed training run used an NVIDIA H100 NVL GPU and PyTorch 2.5.1 with CUDA 12.1 support.
 
+
 ---
 
 ## Part 1: Dataset loading and exploration
@@ -246,7 +247,7 @@ The small epoch-to-epoch fluctuations near the plateau are reasonable because ra
 
 The clean MNIST images contain clear, narrow strokes that form recognizable digits. The forward-diffusion examples show that increasing the timestep adds more visible Gaussian noise and gradually obscures those strokes.
 
-The generated images demonstrate the reverse process. Instead of beginning with a recognizable digit, inference beginsd some image structure, but the recovered structure does not consistently match complete MNIST digits. This demonstrates that reducing noise alone is not sufficient. The network must also learn a strong representation of the underlying digit distribution.
+The generated images demonstrate the reverse process. Instead of beginning with a recognizable digit, inference begins with random Gaussian noise. The trained CNN repeatedly estimates and removes noise, transforming the initial random textures into connected, high-contrast shapes. The final images recover some image structure, but the recovered structure does not consistently match complete MNIST digits. This demonstrates that reducing noise alone is not sufficient. The network must also learn a strong representation of the underlying digit distribution.
 
 ### Model limitations
 
