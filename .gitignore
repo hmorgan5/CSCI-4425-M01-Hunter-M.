@@ -86,3 +86,11 @@ assignment5-env/
 assignment3-env/
 *.pt
 *.pth
+
+# Assignment 7 required outputs and trained checkpoint
+!assignment7/out/
+!assignment7/out/**
+
+!assignment7/data/
+assignment7/data/*
+!assignment7/data/simple_cnn_diffusion.pth
