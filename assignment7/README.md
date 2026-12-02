@@ -144,7 +144,7 @@ For every training batch, the program performed the following operations:
 2. Sampled Gaussian noise with `torch.randn_like`.
 3. Sampled a random diffusion timestep for each image.
 4. Used the scheduler to mix the clean images with the sampled noise.
-5. passed the noisy images through the CNN.
+5. Passed the noisy images through the CNN.
 6. Calculated mean squared error between the predicted and true noise.
 7. Performed backpropagation.
 8. Updated the CNN parameters using Adam.
