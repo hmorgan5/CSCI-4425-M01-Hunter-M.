@@ -1,8 +1,0 @@
-__pycache__/
-*.py[cod]
-.ipynb_checkpoints/
-.DS_Store
-.venv/
-env/
-# Do not submit downloaded MNIST files
-data/MNIST/
